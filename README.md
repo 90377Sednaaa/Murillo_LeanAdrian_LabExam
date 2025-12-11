@@ -12,7 +12,7 @@ A simple and secure user authentication system built with PHP, HTML, and CSS. Th
 - Form input persistence on errors
 - No database required (uses JSON file storage)
 
-## 📋 Prerequisites
+## Prerequisites
 
 Before running this project, make sure you have:
 
@@ -20,7 +20,7 @@ Before running this project, make sure you have:
 - **PHP 7.4+** installed
 - A modern web browser
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Step 1: Install XAMPP
 Download and install XAMPP from [https://www.apachefriends.org](https://www.apachefriends.org)
@@ -37,13 +37,13 @@ Murillo_LeanAdrian_LabExam/
 ├── register.php           # Registration page
 ├── login.php             # Login page
 ├── dashboard.php         # User dashboard (after login)
-├── logout.php            # Logout handler
 ├── styles.css            # Stylesheet
 ├── cce_logo.png          # Logo image
 ├── users.json            # User data storage (auto-generated)
 └── php-handlers/
     ├── register.php      # Registration logic
-    └── login.php         # Login logic
+    ├── login.php         # Login logic
+    └── logout.php        # Logout handler
 ```
 
 ### Step 4: Start Apache Server
@@ -57,7 +57,7 @@ Open your browser and navigate to:
 http://localhost/Murillo_LeanAdrian_LabExam/register.php
 ```
 
-## 🎯 How to Use
+## How to Use
 
 ### Registration
 1. Navigate to `http://localhost/Murillo_LeanAdrian_LabExam/register.php`
@@ -79,7 +79,7 @@ http://localhost/Murillo_LeanAdrian_LabExam/register.php
 - View your account information
 - Click **Logout** to end your session
 
-## 🔒 Security Features
+## Security Features
 
 - **Password Hashing**: Passwords are hashed using PHP's `password_hash()` function
 - **Input Validation**: All user inputs are validated and sanitized
@@ -95,13 +95,13 @@ http://localhost/Murillo_LeanAdrian_LabExam/register.php
 ### Register Page
 <img width="1899" height="1011" alt="Register Page" src="https://github.com/user-attachments/assets/32b646d8-90bc-4361-b253-9c89c3f5a342" />
 
-## 🎨 Design
+## Design
 
 The UI/UX design was created using Figma. View the design file here:
 
 [Figma Design Link](https://www.figma.com/design/tC1on30MuIjdDMWQK1bvQ6/CS15L?node-id=0-1&t=hRkjglNOnZ233Rx4-1)
 
-## ⚠️ Troubleshooting
+## Troubleshooting
 
 ### "Not Found" Error
 - Ensure Apache is running in XAMPP
@@ -117,7 +117,7 @@ The UI/UX design was created using Figma. View the design file here:
 - Make sure `session_start()` is at the top of PHP files
 - Check that cookies are enabled in your browser
 
-## 📝 Validation Rules
+## Validation Rules
 
 ### Registration
 - **Full Name**: Required, cannot be empty
@@ -137,8 +137,7 @@ The UI/UX design was created using Figma. View the design file here:
 - **Session Handling**: PHP Sessions
 - **Security**: Password hashing, input sanitization
 
-
-## 👤 Author
+## Author
 
 **Lean Adrian Murillo**
 
