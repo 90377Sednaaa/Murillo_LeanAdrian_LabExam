@@ -1,0 +1,171 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  padding: 0;
+  background-image: url("Sign Up.png");
+  background-size: cover;      
+  background-repeat: no-repeat;
+  background-position: center; 
+  background-attachment: fixed; 
+}
+
+.Header{
+    display: flex;
+    border: 1px solid black;
+    height: 67px;
+    width: 170px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 357px;
+    margin-top: 52px;
+    margin-left: 88px;
+    background-image: url("Sign Up.png");
+}
+
+.Header p{
+    font-size: 20px;
+    color: black;
+}
+
+.form-container{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 783px;
+    width: 448.98px;
+    margin-top: 41px;
+    margin-left: 153px;
+    margin-right: 172px;
+}
+
+.form-container2{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 783px;
+    width: 448.98px;
+    padding-top: 120px;
+    margin-top: 41px;
+    margin-left: 153px;
+    margin-right: 172px;
+}
+
+.content{
+    display: flex;
+    justify-content: center;
+}
+
+.image-container {
+  display: flex;
+  justify-content: center;
+}
+
+.cce_logo {
+    
+  width: 1000px;
+}
+
+.header-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header-container p{
+    font-size: 48px;
+}
+
+.header-container p:nth-of-type(2) {
+    font-size: 32px;   
+}
+
+.input-fields {
+    display: flex;
+    flex-direction: column;
+    margin-top: 26px;
+}
+
+.input-fields input {
+    height: 59px;
+    width: 437.87px;
+    border: white;
+    margin-bottom: 10px;
+    border-radius: 50px;
+    padding-left: 10px;
+    font-size: 16px;
+}
+
+.input-fields p {
+    font-size: 24px;
+    margin-left: 24px;
+    margin-bottom: 5px;
+    color: #808080;
+}
+
+form button {
+    height: 59px;
+    width: 437.87px;
+    border: white;
+    border-radius: 50px;
+    background-color: rgba(255, 240, 0, 0.6);
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+form button:hover {
+    background-color: #09550D;
+    color: white;
+}
+
+.sign{
+    display: flex;
+    align-self: flex-start;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 24px;
+}
+
+.sign p{
+    font-size: 20px;
+    color: #808080;
+}
+
+.sign a{
+    text-decoration: none;
+    color: black;
+    margin-left: 5px;
+}
+
+
+.error {
+    background-color: rgb(209, 81, 81);
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    width: auto;
+    height: 60px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.success {
+    background-color: rgb(81, 209, 104);
+    color: white;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: auto;
+    height: 60px;
+    border-radius: 10px;
+    padding: 10px;
+}
